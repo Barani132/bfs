@@ -54,7 +54,5 @@ tree.root.left.left.right = Node(20)
 tree.root.right = Node(5)
 tree.root.right.left = Node(8)
 tree.root.right.right = Node(9)
-
 tree.root.right.left.left = Node(10)
-
 print(tree.levelorder(tree.root))
